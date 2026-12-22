@@ -1,0 +1,2 @@
+# Secrets (clés API) : ne jamais publier
+.env
