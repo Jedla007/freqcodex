@@ -10,7 +10,7 @@ const CACHE = 'freqcodex-v2'
 // Rempli par le script post-build (tous les assets du dist/ + sons + JSON)
 const PRECACHE = [
   '/freqcodex/apple-touch-icon.png',
-  '/freqcodex/assets/index-CTdIQZ4A.js',
+  '/freqcodex/assets/index-BgnkQq3T.js',
   '/freqcodex/assets/index-DU2HQjoV.css',
   '/freqcodex/data/brainwaves.json',
   '/freqcodex/data/breathing.json',
